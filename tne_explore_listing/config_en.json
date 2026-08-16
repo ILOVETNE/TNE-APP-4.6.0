@@ -168,49 +168,49 @@
 "items":[
 {
 "name":"Guwahati",
-"image":"https://explorenortheast.in/wp-content/uploads/2025/12/ENE_TheDropInn_5.webp",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2025/12/ENE_TheDropInn_5.webp",
 "title":"Guwahati",
 "caption":"Assam",
 "location":"242"
 },
 {
 "name":"Shillong",
-"image":"https://explorenortheast.in/wp-content/uploads/2025/12/ENE_OOtOHomestay_YellowHaven_1.webp",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2025/12/ENE_OOtOHomestay_YellowHaven_1.webp",
 "title":"Shillong",
 "caption":"Meghalaya",
 "location":"401"
 },
 {
 "name":"Kaziranga",
-"image":"https://explorenortheast.in/wp-content/uploads/2025/12/ENE_KazirangaHomestay_6.jpeg",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2025/12/ENE_KazirangaHomestay_6.jpeg",
 "title":"Kaziranga",
 "caption":"Assam",
 "location":"248"
 },
 {
 "name":"Dima Hasao",
-"image":"https://explorenortheast.in/wp-content/uploads/2025/12/SherpaCamping.jpg",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2025/12/SherpaCamping.jpg",
 "title":"Dima Hasao",
 "caption":"Assam",
 "location":"266"
 },
 {
 "name":"Cherrapunji (Sohra)",
-"image":"https://explorenortheast.in/wp-content/uploads/2025/12/ENE_Mr_Swer_homestay_7-scaled.webp",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2025/12/ENE_Mr_Swer_homestay_7-scaled.webp",
 "title":"Cherrapunji (Sohra)",
 "caption":"Meghalaya",
 "location":"402"
 },
 {
 "name":"Kohima",
-"image":"https://explorenortheast.in/wp-content/uploads/2026/01/ENE_AlphaVillaHomestay_9.webp",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2026/01/ENE_AlphaVillaHomestay_9.webp",
 "title":"Kohima",
 "caption":"Nagaland",
 "location":"408"
 },
 {
 "name":"Agartala",
-"image":"https://explorenortheast.in/wp-content/uploads/2025/12/ENE_SkyChalet_Rafale_1.webp",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2025/12/ENE_SkyChalet_Rafale_1.webp",
 "title":"Agartala",
 "caption":"Tripura",
 "location":"424"
@@ -750,28 +750,28 @@
 "items":[
 {
 "name":"Assam",
-"image":"https://explorenortheast.in/wp-content/uploads/2025/12/ENE_TheDropInn_5.webp",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2025/12/ENE_TheDropInn_5.webp",
 "title":"Assam",
 "caption":"The land of the mighty Brahmaputra",
 "location":"141"
 },
 {
 "name":"Meghalaya",
-"image":"https://explorenortheast.in/wp-content/uploads/2025/12/ENE_Mr_Swer_homestay_7-scaled.webp",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2025/12/ENE_Mr_Swer_homestay_7-scaled.webp",
 "title":"Meghalaya",
 "caption":"The abode of clouds",
 "location":"143"
 },
 {
 "name":"Nagaland",
-"image":"https://explorenortheast.in/wp-content/uploads/2026/01/ENE_AlphaVillaHomestay_9.webp",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2026/01/ENE_AlphaVillaHomestay_9.webp",
 "title":"Nagaland",
 "caption":"Land of festivals",
 "location":"144"
 },
 {
 "name":"Tripura",
-"image":"https://explorenortheast.in/wp-content/uploads/2025/12/ENE_SkyChalet_Rafale_1.webp",
+"image":"https://explore.traditionalnortheast.com/wp-content/uploads/2025/12/ENE_SkyChalet_Rafale_1.webp",
 "title":"Tripura",
 "caption":"Hills, palaces & heritage",
 "location":"147"
@@ -1102,7 +1102,7 @@
 "ImageProxyQuality":80,
 "GeocoderBase":"https://geo.1northeast.com",
 "ProductListLayout":"list",
-"ImageProxyAllowedHosts":"traditionalnortheast.com,explorenortheast.in"
+"ImageProxyAllowedHosts":"traditionalnortheast.com,explore.traditionalnortheast.com"
 },
 "TabBar":[
 {
@@ -1194,7 +1194,7 @@
 "admin"],
 "title":"QR Scan",
 "script":"function hideElements() {\n    // Hide header\n    const header = document.getElementById('header');\n    if (header) header.style.display = 'none';\n\n    // Hide \"Dashboard Navigation\" black bar\n    const dashboardNavTrigger = document.querySelector('.dashboard-responsive-nav-trigger');\n    if (dashboardNavTrigger) dashboardNavTrigger.style.display = 'none';\n\n    // Hide \"My Bookings\" title bar\n    const titleBar = document.getElementById('titlebar');\n    if (titleBar) titleBar.style.display = 'none';\n}\n\n// Run when DOM is loaded\ndocument.addEventListener('DOMContentLoaded', hideElements);\n\n// Run again after 1 second (in case elements load later via AJAX)\nsetTimeout(hideElements, 1000);\n\n// Keep checking every 2 seconds (optional, in case they reappear)\nsetInterval(hideElements, 2000);\n",
-"webUrl":"https://explorenortheast.in/qr-scan/",
+"webUrl":"https://explore.traditionalnortheast.com/qr-scan/",
 "buttons":[],
 "enableClose":true,
 "webViewMode":true,
